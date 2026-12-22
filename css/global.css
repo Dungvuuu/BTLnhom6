@@ -1,0 +1,5 @@
+:root { --mint:#2EC4B6; --orange:#FF9F1C; --bg:#FFF8F0; --text:#2B2D42; }
+body { background: var(--bg); color: var(--text); font-family: "Be Vietnam Pro", sans-serif; }
+.card { border: 0; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+.navbar { background-color: var(--mint) !important; }
+.btn-warning { background-color: var(--orange); border-color: var(--orange); color: #fff; }
